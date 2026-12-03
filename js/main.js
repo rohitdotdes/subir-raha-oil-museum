@@ -20,7 +20,7 @@ document.getElementById("site-header").outerHTML = `
     <span><button data-fs="16px">A</button> <button data-fs="18px">A+</button> <button data-fs="20px">A++</button></span>
     <button id="hc">◐ High contrast</button></div>
   <nav class="nav" aria-label="Main">
-    <a class="crest" href="index.html" aria-label="Home">SR</a>
+   <a class="crest" href="index.html" aria-label="Home"><img src="images/logo.png" alt="Subir Raha Oil Museum" onerror="this.replaceWith('SR')"></a>
     <div class="brand"><b>Subir Raha Oil Museum</b><small>TEL BHAWAN · DEHRADUN</small></div>
     ${PAGES.map(([f,l])=>`<a class="tab ${f===active?"on":""}" href="${f}.html">${l}</a>`).join("")}
   </nav></header>`;
