@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=JetBrains+Mono&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"><title>Subir Raha Oil Museum · Visit &amp; Demos</title></head>
+<body data-page="index"><div id="site-header"></div>
+<main>
+<section class="hero ph"><img src="images/p1.jpg" alt="Patiala House at dusk" onerror="this.remove()">
+ <p class="eyebrow">India’s energy heritage, brought to life</p><h1 class="h1">A story beneath<br>the surface</h1>
+ <div class="row"><a class="btn light" href="#plan">Plan your visit</a><a class="t" href="exhibits.html">TRY THE QR EXHIBIT GUIDE ↗</a></div>
+ <div class="legend"><span>SUBIR RAHA OIL MUSEUM · TEL BHAWAN, DEHRADUN</span><span>PATIALA HOUSE, 1956 / MUSEUM, 2005</span></div></section>
+<section class="facts wrap" aria-label="Visit at a glance">
+ <div><span class="label">Opening hours</span><b>Mon–Fri · 10 AM–5 PM</b><span class="small">Saturday &amp; Sunday closed</span></div>
+ <div><span class="label">Admission</span><b>₹10 standard entry</b><span class="small">Proposed guided + rig pass: ₹50</span></div>
+ <div><span class="label">Your visit</span><b>5 sectors · 60–90 min</b><span class="small">Indoor galleries &amp; outdoor rigs</span></div>
+ <div><span class="label">Find us</span><b>Tel Bhawan, ONGC HQ</b><span class="small">Dehradun · Photo ID required</span></div></section>
+<section class="split"><div class="pad"><p class="eyebrow">A place for the curious</p><h2 class="h1">Discover the<br>world of oil.</h2>
+ <p class="lead">From Digboi’s first derricks to full-scale rigs. Five sectors. One remarkable story.</p><a class="btn" href="exhibits.html">Explore the collection</a></div>
+ <div class="ph"><img src="images/p2.jpg" alt="Outdoor machinery in a heritage garden" onerror="this.remove()"></div></section>
+<section class="wrap"><div class="center"><p class="eyebrow">The story of Patiala House</p><h2 class="h2">A house of many chapters</h2></div>
+ <div class="timeline"><div><b>1956</b>Built for the Maharaja of Patiala</div><div><b>1957</b>Acquired by ONGC</div><div><b>2005</b>Museum opened · 14 August</div><div><b>2010</b>Renamed for Subir Raha</div></div></section>
+<section class="book ph" id="plan"><img src="images/p3.jpg" alt="" onerror="this.remove()">
+ <div class="card"><div class="side" id="pass-side">
+  <p class="eyebrow">Come and explore</p><h2 class="h1" style="font-size:2.5rem">Plan<br>your visit</h2>
+  <p style="color:var(--soft)">Choose a weekday slot. Ten pooled visitors unlock the outdoor rig demo.</p><hr class="rule">
+  <div><span id="qr-slot"></span><p style="font:1.45rem/1.45 var(--serif);margin-top:12px">Your QR pass appears here.</p><p class="small" style="font-size:.9rem">Book below, then show your pass and photo ID at the Tel Bhawan gate.</p></div></div>
+ <form id="book" novalidate><div style="display:grid;gap:24px">
+  <div style="display:flex;justify-content:space-between" class="label"><span style="color:var(--ink)">01 / Choose your demo</span><span>Weekdays only</span></div>
+  <div class="slots" id="slots"></div><hr class="rule"><span class="label" style="color:var(--ink)">02 / Who’s exploring?</span>
+  <div class="fields"><label class="field">Visitor / group name<input id="name" placeholder="Enter your name" autocomplete="name"></label>
+   <label class="field">Visitor profile<select id="profile"></select></label>
+   <div class="field">Number of visitors<div class="stepper"><button type="button" id="minus" aria-label="Fewer visitors">−</button><b id="count">2</b><button type="button" id="plus" aria-label="More visitors">+</button></div></div>
+   <label class="field">Pass tier<select id="tier"></select></label></div>
+  <p class="err" id="err" role="alert"></p>
+  <div class="total"><div><span class="label" style="color:var(--soft)">Total · <span id="tcount">2</span> visitors</span><b id="total">₹20</b></div><button class="btn solid" type="submit">Generate QR entry pass</button></div></div></form></div></section>
+</main><div id="site-footer"></div><script src="js/data.js"></script><script src="js/main.js"></script><script src="js/pages.js"></script></body></html>
